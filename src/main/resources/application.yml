@@ -1,0 +1,15 @@
+#
+#spring:
+#  data:
+#    mongodb:
+#      uri: mongodb://localhost:27017/employeedb
+
+# Mongodb Atlas
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://anoopavk1989_db_user:UyH1hQDccQ6RJWiR@clusterdemo1.o0uziht.mongodb.net/cvs_demo?appName=ClusterDemo1
+      auto-index-creation: true
+
+server:
+  port: 8080
